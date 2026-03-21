@@ -17,7 +17,7 @@ export default function AboutPage() {
   return (
     <div>
       <PageHeader
-        title="About ZAYA CODE HUB"
+        title="About us"
         subtitle="We are a team of passionate creators, thinkers, and innovators dedicated to building the future of technology."
       />
 

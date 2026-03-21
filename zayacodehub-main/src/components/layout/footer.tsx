@@ -52,7 +52,7 @@ export function Footer() {
                     <a href="tel:7033399183" className="hover:text-primary">Phone: 7033399183</a>
                 </li>
                 <li>
-                    <a href="mailto:info@zayacodehub.com" className="hover:text-primary">info@zayacodehub.com</a>
+                    <a href="mailto:info@zayacodehub.com" className="hover:text-primary">zayacodehub@gmail.com</a>
                 </li>
               </ul>
             </div>
